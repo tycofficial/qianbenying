@@ -1,20 +1,20 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-28T20:17:09+08:00",
+  "updated": "2026-12-28T20:25:16+08:00",
   "versions": [
     {
-      "id": "progress-0976-18f569921cefee8c",
+      "id": "progress-1069-18f56a699324f37c",
       "label": "声の行方 · 新版进度",
-      "description": "新版正在制作，片段从序幕开始。已更新至 00:32.53。",
-      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-0976f-1080p30.mp4",
+      "description": "新版正在制作，片段从序幕开始。已更新至 00:35.63。",
+      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-1069f-1080p30.mp4",
       "poster": "cover.jpg",
-      "seconds": 32.53333,
-      "frames": 976,
-      "bytes": 87936218,
-      "filename": "千本桜-声の行方-976帧.mp4",
+      "seconds": 35.63333,
+      "frames": 1069,
+      "bytes": 97959727,
+      "filename": "千本桜-声の行方-1069帧.mp4",
       "silent": false,
-      "sha256": "sha256:7be413588d2a6976785d28c0ae52fe979478f5809efd17ad559372679c01a1cd"
+      "sha256": "sha256:29fbd5c735bc46b6e33fffbd0c795ed799623d5d10adf5359be28ad4cc1a68ee"
     },
     {
       "id": "original-7574-18f51cacf05306d4",
@@ -42,7 +42,19 @@
     {
       "src": "river.jpg",
       "alt": "河岸 · 一瓣樱花"
+    },
+    {
+      "src": "harbour.jpg",
+      "alt": "海湾 · 贴水入城"
+    },
+    {
+      "src": "umbrella.jpg",
+      "alt": "天际 · 风中游鲤"
+    },
+    {
+      "src": "wheels.jpg",
+      "alt": "街钟 · 回到轨道"
     }
   ],
-  "frameCount": 976
+  "frameCount": 1069
 }
