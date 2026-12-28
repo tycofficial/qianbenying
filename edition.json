@@ -1,20 +1,20 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-28T20:00:50+08:00",
+  "updated": "2026-12-28T20:17:09+08:00",
   "versions": [
     {
-      "id": "progress-0795-18f568e0437006a8",
+      "id": "progress-0976-18f569921cefee8c",
       "label": "声の行方 · 新版进度",
-      "description": "新版正在制作，片段从序幕开始。已更新至 00:26.50。",
-      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-0795f-1080p30.mp4",
+      "description": "新版正在制作，片段从序幕开始。已更新至 00:32.53。",
+      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-0976f-1080p30.mp4",
       "poster": "cover.jpg",
-      "seconds": 26.5,
-      "frames": 795,
-      "bytes": 68024778,
-      "filename": "千本桜-声の行方-795帧.mp4",
+      "seconds": 32.53333,
+      "frames": 976,
+      "bytes": 87936218,
+      "filename": "千本桜-声の行方-976帧.mp4",
       "silent": false,
-      "sha256": "sha256:f2881bd5130e840c7a653bada1db3b23576bdcb26fd143e7733622d2bff2bb89"
+      "sha256": "sha256:7be413588d2a6976785d28c0ae52fe979478f5809efd17ad559372679c01a1cd"
     },
     {
       "id": "original-7574-18f51cacf05306d4",
@@ -44,5 +44,5 @@
       "alt": "河岸 · 一瓣樱花"
     }
   ],
-  "frameCount": 795
+  "frameCount": 976
 }
