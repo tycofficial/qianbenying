@@ -83,7 +83,7 @@ function render(data,id){
  document.querySelector('.shotsLink')?.remove();$('#editions .line h2').textContent='影片版本';
  $('#watch').hidden=false;$('#download').hidden=false;
  chosen(data.versions.find(v=>v.id===id)||data.versions[0]);
- if(prev&&active)toast('已切换到 '+active.label)
+ if(prev&&active)toast('当前版本 · '+active.label)
 }
 function notify(){
  if(!waiting)return;
@@ -92,9 +92,14 @@ function notify(){
 async function update(manual=false){
  if(reading)return;reading=true;$('#refresh').disabled=true;
  try{
-  const r=await fetch('./edition.json',{cache:'no-store',signal:AbortSignal.timeout(15000)});
+  const controller=new AbortController(),watchdog=setTimeout(()=>controller.abort(),15000);
+  let r;try{
+   const slot=manual?Date.now():Math.floor(Date.now()/60000);
+   r=await fetch('./edition.json?at='+slot,{cache:'no-store',signal:controller.signal});
+  }finally{clearTimeout(watchdog)}
   if(!r.ok)throw Error(String(r.status));const d=validate(await r.json());
   if(!edition){render(d);return}
+  if(Date.parse(d.updated)<Date.parse(edition.updated)){if(manual)toast('已保留较新的影片');return}
   if(edition.updated===d.updated && edition.versions.length===d.versions.length){if(manual)toast('当前已是最新版本');if(!waiting)$('#notice').hidden=true;return}
   if(theater.open||photo.open){waiting=d;notify();return}
   render(d,!active||active.id===edition.versions[0]?.id?null:active.id)
@@ -105,4 +110,5 @@ async function update(manual=false){
 $('#refresh').onclick=()=>update(true);
 $('#share').onclick=async()=>{try{await navigator.clipboard.writeText(location.origin+location.pathname);toast('放映室链接已复制')}catch{window.prompt('复制放映室链接',location.origin+location.pathname)}};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)update()});
+try{const first=document.querySelector('#filmIndex');if(first)render(validate(JSON.parse(first.textContent)))}catch{}
 setInterval(()=>{if(!document.hidden)update()},60000);update();
