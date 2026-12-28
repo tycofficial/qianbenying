@@ -117,7 +117,15 @@ function screen(item){
      const base=Math.max(0,meta.chunks.findIndex(c=>c.end>Math.min(item.seconds-.02,now+.004)));
      const keep=Math.max(0,base-3);
      if(sb.buffered.length&&sb.buffered.start(0)<meta.chunks[keep].start-.12){
-       sb.remove(0,meta.chunks[keep].start-.04);return
+       appended=-1;sb.remove(0,meta.chunks[keep].start-.04);return
+     }
+     // On a long reverse seek discard only distant, disconnected islands.
+     // A later seek can bring a segment back, including the last appended one.
+     for(let j=sb.buffered.length-1;j>=0;j--){
+      if(sb.buffered.start(j)<=now+28)break;
+      const a=j?sb.buffered.end(j-1):0;
+      const from=(a+sb.buffered.start(j))/2;
+      appended=-1;sb.remove(from,sb.buffered.end(j)+.25);return
      }
      let i=base;
      while(i<meta.chunks.length){
