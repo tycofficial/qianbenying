@@ -1,7 +1,7 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-28T21:07:43+08:00",
+  "updated": "2026-12-28T21:09:01+08:00",
   "versions": [
     {
       "id": "progress-1712-18f56cbdc9e978f0",
@@ -14,7 +14,13 @@
       "bytes": 146566651,
       "filename": "千本桜-声の行方-1712帧.mp4",
       "silent": false,
-      "sha256": "sha256:e7c01e6b77e9f5bbbe3954ca49da6aa374b80946aa1e2680e649cba0d8b6df69"
+      "sha256": "sha256:e7c01e6b77e9f5bbbe3954ca49da6aa374b80946aa1e2680e649cba0d8b6df69",
+      "stream": {
+        "src": "stream/3a430657c042e1dd80fe68a456967397d0d3bbd8.m3u8",
+        "codec": "640029",
+        "bytes": 48883989,
+        "parts": 14
+      }
     },
     {
       "id": "original-7574-18f51cacf05306d4",
