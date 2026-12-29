@@ -21,7 +21,7 @@ function validate(d){
  if(d.incoming){
   const u=d.incoming;
   if(!u.instant||!u.stream||!/^progress-[0-9]{4}-[a-f0-9]{8,18}$/.test(u.id)||u.frames!==d.frameCount||u.bytes<u.stream.bytes||u.bytes>u.stream.bytes+300000||u.frames<1||u.frames>7574||Math.abs(u.seconds-u.frames/30)>.001)throw Error('增量影片无效');
-  d={...d,versions:[u,...d.versions.filter(v=>!v.id.startsWith('progress-'))]};
+  d={...d,versions:[u,...d.versions.filter(v=>v.archived||!v.id.startsWith('progress-'))]};
   delete d.incoming
  }
  if(!(d.total>0&&Number.isFinite(d.total))||!Number.isFinite(Date.parse(d.updated))||!Array.isArray(d.versions)||!Array.isArray(d.stills))throw Error('无影片');
