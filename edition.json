@@ -1,26 +1,26 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-29T15:50:35+08:00",
+  "updated": "2026-12-29T16:01:06+08:00",
   "versions": [
     {
-      "id": "progress-4722-18f5a9f39f857924",
+      "id": "progress-4816-18f5aa823dd88bb4",
       "label": "声の行方 · 新版进度",
-      "description": "新版正在制作，片段从序幕开始。已更新至 02:37.40。",
-      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-4722f-4fc9743efa-1080p30.mp4",
+      "description": "新版正在制作，片段从序幕开始。已更新至 02:40.53。",
+      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-4816f-0675eb6c64-1080p30.mp4",
       "poster": "cover.jpg",
-      "seconds": 157.4,
-      "frames": 4722,
-      "bytes": 396502527,
-      "filename": "千本桜-声の行方-4722帧.mp4",
+      "seconds": 160.53333,
+      "frames": 4816,
+      "bytes": 407189869,
+      "filename": "千本桜-声の行方-4816帧.mp4",
       "silent": false,
-      "revision": "4fc9743efa",
-      "sha256": "sha256:11364cbf8ca76d952086b5f0a18a4e79a622ee034e2e12341ad28345e79b1604",
+      "revision": "0675eb6c64",
+      "sha256": "sha256:99ca2618d3cc5232e6841e4a3986a64a36fc729c96ead8eb71b95c62b01e83ab",
       "stream": {
-        "src": "stream/e54f8dc4b7caa369c846538d3bba5f79aa641d0c.m3u8",
+        "src": "stream/7c49dd5209fdeae2cd123830de888ee8f26ab43f.m3u8",
         "codec": "640029",
-        "bytes": 132448878,
-        "parts": 39
+        "bytes": 135203331,
+        "parts": 40
       }
     },
     {
@@ -81,5 +81,5 @@
       "alt": "暮桥 · 电车追着落日"
     }
   ],
-  "frameCount": 4722
+  "frameCount": 4816
 }
