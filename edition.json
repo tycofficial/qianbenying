@@ -1,26 +1,26 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-29T13:27:30+08:00",
+  "updated": "2026-12-29T13:34:58+08:00",
   "versions": [
     {
-      "id": "progress-3314-18f5a2250b4cbe64",
+      "id": "progress-3407-18f5a28f261b6b04",
       "label": "声の行方 · 新版进度",
-      "description": "新版正在制作，片段从序幕开始。已更新至 01:50.47。",
-      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-3314f-e218f63cbf-1080p30.mp4",
+      "description": "新版正在制作，片段从序幕开始。已更新至 01:53.57。",
+      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-3407f-18c9ae7eff-1080p30.mp4",
       "poster": "cover.jpg",
-      "seconds": 110.46667,
-      "frames": 3314,
-      "bytes": 277532058,
-      "filename": "千本桜-声の行方-3314帧.mp4",
+      "seconds": 113.56667,
+      "frames": 3407,
+      "bytes": 283734070,
+      "filename": "千本桜-声の行方-3407帧.mp4",
       "silent": false,
-      "revision": "e218f63cbf",
-      "sha256": "sha256:4fcdaba92f8a8d995630444a7c3fa98d69f18ffdaa73f0c608ff379cf7b5f7ed",
+      "revision": "18c9ae7eff",
+      "sha256": "sha256:6a1e84a3db886d93223b9dec35d5c72a08dc8cd4c1eb0e48a6e0e0bbbc4d6d36",
       "stream": {
-        "src": "stream/3b7de24bfd4875ab77938e234632d2b0913ca94d.m3u8",
+        "src": "stream/7f82ddba8fd3d7a2a570223b68009f8eb02af99b.m3u8",
         "codec": "640029",
-        "bytes": 92942617,
-        "parts": 27
+        "bytes": 95678752,
+        "parts": 28
       }
     },
     {
@@ -69,5 +69,5 @@
       "alt": "街钟 · 回到轨道"
     }
   ],
-  "frameCount": 3314
+  "frameCount": 3407
 }
