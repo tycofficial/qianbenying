@@ -1,26 +1,26 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-29T21:34:06+08:00",
+  "updated": "2026-12-29T21:35:14+08:00",
   "versions": [
     {
-      "id": "progress-0655-18f5bc8a4798906c",
+      "id": "progress-0795-18f5bcc80d6c7b2c",
       "label": "声の行方 · 全三维重构",
-      "description": "从朱桥和晨车出发。当前已收录 00:21.83。",
-      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-0655f-a7d250698a-1080p30.mp4",
+      "description": "从朱桥和晨车出发。当前已收录 00:26.50。",
+      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-0795f-a0b661e729-1080p30.mp4",
       "poster": "cover.jpg",
-      "seconds": 21.83333,
-      "frames": 655,
-      "bytes": 47549130,
-      "filename": "千本桜-初音重构版-655帧.mp4",
+      "seconds": 26.5,
+      "frames": 795,
+      "bytes": 54801505,
+      "filename": "千本桜-初音重构版-795帧.mp4",
       "silent": false,
-      "revision": "a7d250698a",
-      "sha256": "sha256:63ddc1a7574f3e1632ad43e25f9e8df30a2e1242b918ee9fa369be5b45510e89",
+      "revision": "a0b661e729",
+      "sha256": "sha256:0313c7bdae951f23f063e3bdacb12e4f6a2c6dcafa21ac248f067b9a9f280028",
       "stream": {
-        "src": "stream/f5dff2e40568bebf79854aec843c8ae4096aaace.m3u8",
+        "src": "stream/3ad20ee446df1f29897898c869d44174a33966bf.m3u8",
         "codec": "640029",
-        "bytes": 18450978,
-        "parts": 6
+        "bytes": 22380310,
+        "parts": 7
       }
     },
     {
@@ -78,23 +78,5 @@
       "alt": "旧剪辑 · 一瓣樱花"
     }
   ],
-  "incoming": {
-    "id": "progress-0795-18f5bcc80d6c7b2c",
-    "label": "声の行方 · 全三维重构",
-    "description": "最新桌面剪辑已可播放，高清原文件正在同步。",
-    "poster": "cover.jpg",
-    "seconds": 26.5,
-    "frames": 795,
-    "bytes": 22381677,
-    "filename": "千本桜-初音重构版-795帧-在线版.mp4",
-    "silent": false,
-    "instant": true,
-    "stream": {
-      "src": "stream/3ad20ee446df1f29897898c869d44174a33966bf.m3u8",
-      "codec": "640029",
-      "bytes": 22380310,
-      "parts": 7
-    }
-  },
   "frameCount": 795
 }
