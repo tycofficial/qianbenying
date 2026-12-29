@@ -1,7 +1,7 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-30T04:11:35+08:00",
+  "updated": "2026-12-30T04:18:30+08:00",
   "versions": [
     {
       "id": "progress-1899-18f5d2459d82f320",
@@ -90,5 +90,23 @@
       "alt": "旧剪辑 · 回到轨道"
     }
   ],
-  "frameCount": 1899
+  "incoming": {
+    "id": "progress-1992-18f5d2c7f57b57e8",
+    "label": "声の行方 · 全三维重构",
+    "description": "最新桌面剪辑已可播放，高清原文件正在同步。",
+    "poster": "cover.jpg",
+    "seconds": 66.4,
+    "frames": 1992,
+    "bytes": 56338363,
+    "filename": "千本桜-初音重构版-1992帧-在线版.mp4",
+    "silent": false,
+    "instant": true,
+    "stream": {
+      "src": "stream/4f2f57ab6e81bd9ba93397b80b6103e18ecc52a7.m3u8",
+      "codec": "640029",
+      "bytes": 56336996,
+      "parts": 16
+    }
+  },
+  "frameCount": 1992
 }
