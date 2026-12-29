@@ -1,7 +1,7 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-29T14:39:06+08:00",
+  "updated": "2026-12-29T14:44:36+08:00",
   "versions": [
     {
       "id": "progress-4144-18f5a6070fd17ae8",
@@ -67,6 +67,18 @@
     {
       "src": "wheels.jpg",
       "alt": "街钟 · 回到轨道"
+    },
+    {
+      "src": "evening-lamps.jpg",
+      "alt": "灯河 · 隔水相望"
+    },
+    {
+      "src": "sky-road.jpg",
+      "alt": "云顶 · 风筝越过塔尖"
+    },
+    {
+      "src": "clock-bridge.jpg",
+      "alt": "暮桥 · 电车追着落日"
     }
   ],
   "frameCount": 4144
