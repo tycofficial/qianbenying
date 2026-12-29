@@ -1,27 +1,21 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-29T22:22:44+08:00",
+  "updated": "2026-12-29T22:25:50+08:00",
   "versions": [
     {
-      "id": "progress-1625-18f5bf65268f3c58",
+      "id": "progress-1712-18f5bf99ee76d260",
       "label": "声の行方 · 全三维重构",
-      "description": "从朱桥和晨车出发。当前已收录 00:54.17。",
-      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-1625f-7e7cf62a37-1080p30.mp4",
+      "description": "从朱桥和晨车出发。当前已收录 00:57.07。",
+      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-1712f-49374c3f8a-1080p30.mp4",
       "poster": "cover.jpg",
-      "seconds": 54.16667,
-      "frames": 1625,
-      "bytes": 110339758,
-      "filename": "千本桜-初音重构版-1625帧.mp4",
+      "seconds": 57.06667,
+      "frames": 1712,
+      "bytes": 115573560,
+      "filename": "千本桜-初音重构版-1712帧.mp4",
       "silent": false,
-      "revision": "7e7cf62a37",
-      "sha256": "sha256:63fa923d16ddce451cbe11b9ebc588cf1cb9cbe9b1a3fe087518bcf71a383ecb",
-      "stream": {
-        "src": "stream/8d706dfacb322a48b6136fb2a5b0dc21a404aeb8.m3u8",
-        "codec": "640029",
-        "bytes": 45919841,
-        "parts": 13
-      }
+      "revision": "49374c3f8a",
+      "sha256": "sha256:74e73136980513c6db1fa69b41e273456705f64162fa196492643ef5dfe88d5c"
     },
     {
       "id": "progress-6014-18f5b22f3fd847d8",
@@ -90,5 +84,5 @@
       "alt": "旧剪辑 · 回到轨道"
     }
   ],
-  "frameCount": 1625
+  "frameCount": 1712
 }
