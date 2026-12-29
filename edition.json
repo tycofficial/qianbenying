@@ -1,26 +1,26 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-30T04:27:15+08:00",
+  "updated": "2026-12-30T04:28:49+08:00",
   "versions": [
     {
-      "id": "progress-1992-18f5d2c7f57b57e8",
+      "id": "progress-2086-18f5d346b6200894",
       "label": "声の行方 · 全三维重构",
-      "description": "从朱桥和晨车出发。当前已收录 01:06.40。",
-      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-1992f-6e02d01362-1080p30.mp4",
+      "description": "从朱桥和晨车出发。当前已收录 01:09.53。",
+      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-2086f-4af5a11f82-1080p30.mp4",
       "poster": "cover.jpg",
-      "seconds": 66.4,
-      "frames": 1992,
-      "bytes": 130264348,
-      "filename": "千本桜-初音重构版-1992帧.mp4",
+      "seconds": 69.53333,
+      "frames": 2086,
+      "bytes": 135012732,
+      "filename": "千本桜-初音重构版-2086帧.mp4",
       "silent": false,
-      "revision": "6e02d01362",
-      "sha256": "sha256:4afc298a62d5ed8cc1f5821bb382898a786dc6ecd87b5ea94b53802ae986589d",
+      "revision": "4af5a11f82",
+      "sha256": "sha256:70e5ebe8da4f080384a236b1e9de00471bc88ec44013e7953c8dcd86d3b0dd93",
       "stream": {
-        "src": "stream/4f2f57ab6e81bd9ba93397b80b6103e18ecc52a7.m3u8",
+        "src": "stream/98d39b81a971e4b81df61170b31f33f3b1ce8508.m3u8",
         "codec": "640029",
-        "bytes": 56336996,
-        "parts": 16
+        "bytes": 59093407,
+        "parts": 17
       }
     },
     {
@@ -90,23 +90,5 @@
       "alt": "旧剪辑 · 回到轨道"
     }
   ],
-  "incoming": {
-    "id": "progress-2086-18f5d346b6200894",
-    "label": "声の行方 · 全三维重构",
-    "description": "最新桌面剪辑已可播放，高清原文件正在同步。",
-    "poster": "cover.jpg",
-    "seconds": 69.53333,
-    "frames": 2086,
-    "bytes": 59094774,
-    "filename": "千本桜-初音重构版-2086帧-在线版.mp4",
-    "silent": false,
-    "instant": true,
-    "stream": {
-      "src": "stream/98d39b81a971e4b81df61170b31f33f3b1ce8508.m3u8",
-      "codec": "640029",
-      "bytes": 59093407,
-      "parts": 17
-    }
-  },
   "frameCount": 2086
 }
