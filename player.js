@@ -340,7 +340,7 @@ async function update(manual=false){
   let prev=lastMirror;
   try{prev=Math.max(prev,Number(localStorage.getItem('film-check-v3'))||0)}catch{}
   if(location.hostname==='tycofficial.github.io'&&now>cooldown&&
-    (manual||!edition||now-Date.parse(edition.updated)<7200000)&&
+    (manual||!edition||edition.versions[0]?.id.startsWith('progress-')||now-Date.parse(edition.updated)<7200000)&&
     (manual?now-prev>12000:now-prev>74000)){
     lastMirror=now;
     try{localStorage.setItem('film-check-v3',String(now))}catch{}
