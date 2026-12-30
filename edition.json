@@ -1,7 +1,7 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-30T09:04:15+08:00",
+  "updated": "2026-12-30T12:23:18+08:00",
   "versions": [
     {
       "id": "progress-4237-18f5e208b744b730",
@@ -102,5 +102,23 @@
       "alt": "旧剪辑 · 电车追着落日"
     }
   ],
-  "frameCount": 4237
+  "incoming": {
+    "id": "progress-4348-18f5e29c508b4c7c",
+    "label": "声の行方 · 全三维重构",
+    "description": "最新桌面剪辑已可播放，高清原文件正在同步。",
+    "poster": "cover.jpg",
+    "seconds": 144.93333,
+    "frames": 4348,
+    "bytes": 125376073,
+    "filename": "千本桜-初音重构版-4348帧-在线版.mp4",
+    "silent": false,
+    "instant": true,
+    "stream": {
+      "src": "stream/2b0758739b804d551757e5ec9615a0e8e5305f04.m3u8",
+      "codec": "640029",
+      "bytes": 125374706,
+      "parts": 36
+    }
+  },
+  "frameCount": 4348
 }
