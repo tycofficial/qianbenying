@@ -1,26 +1,26 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-30T08:08:24+08:00",
+  "updated": "2026-12-30T08:11:34+08:00",
   "versions": [
     {
-      "id": "progress-3676-18f5dec7560f0d60",
+      "id": "progress-3769-18f5df4d0e98030c",
       "label": "声の行方 · 全三维重构",
-      "description": "从朱桥和晨车出发。当前已收录 02:02.53。",
-      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-3676f-2e9eabb774-1080p30.mp4",
+      "description": "从朱桥和晨车出发。当前已收录 02:05.63。",
+      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-3769f-8ac682207a-1080p30.mp4",
       "poster": "cover.jpg",
-      "seconds": 122.53333,
-      "frames": 3676,
-      "bytes": 260355729,
-      "filename": "千本桜-初音重构版-3676帧.mp4",
+      "seconds": 125.63333,
+      "frames": 3769,
+      "bytes": 265995085,
+      "filename": "千本桜-初音重构版-3769帧.mp4",
       "silent": false,
-      "revision": "2e9eabb774",
-      "sha256": "sha256:1a55cb6a35a431e744968f884b4455b3169bbc63bdadc73e42693342acd8cc7e",
+      "revision": "8ac682207a",
+      "sha256": "sha256:9c955bcea87fac94af2161cbe98f0cb63936ef8ebb99dcad26dd467aeba16388",
       "stream": {
-        "src": "stream/5319af1859fda972b5082273d6f7f7007618e5c0.m3u8",
+        "src": "stream/e6fcba3523ccb7514f5292bc5993b275c1d28fa1.m3u8",
         "codec": "640029",
-        "bytes": 105768006,
-        "parts": 30
+        "bytes": 108506909,
+        "parts": 31
       }
     },
     {
@@ -90,23 +90,5 @@
       "alt": "旧剪辑 · 回到轨道"
     }
   ],
-  "incoming": {
-    "id": "progress-3769-18f5df4d0e98030c",
-    "label": "声の行方 · 全三维重构",
-    "description": "最新桌面剪辑已可播放，高清原文件正在同步。",
-    "poster": "cover.jpg",
-    "seconds": 125.63333,
-    "frames": 3769,
-    "bytes": 108508276,
-    "filename": "千本桜-初音重构版-3769帧-在线版.mp4",
-    "silent": false,
-    "instant": true,
-    "stream": {
-      "src": "stream/e6fcba3523ccb7514f5292bc5993b275c1d28fa1.m3u8",
-      "codec": "640029",
-      "bytes": 108506909,
-      "parts": 31
-    }
-  },
   "frameCount": 3769
 }
