@@ -1,7 +1,7 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-30T12:24:54+08:00",
+  "updated": "2026-12-30T13:11:22+08:00",
   "versions": [
     {
       "id": "progress-4348-18f5e29c508b4c7c",
@@ -70,37 +70,55 @@
       "alt": "序幕 · 朱桥晨车"
     },
     {
-      "src": "still.jpg",
-      "alt": "旧剪辑 · 琴键上的脚步"
+      "src": "scene-jinriki.jpg",
+      "alt": "初音 · 迎风骑行"
     },
     {
-      "src": "river.jpg",
-      "alt": "旧剪辑 · 一瓣樱花"
+      "src": "scene-lanterns.jpg",
+      "alt": "河岸 · 花灯初上"
     },
     {
-      "src": "harbour.jpg",
-      "alt": "旧剪辑 · 贴水入城"
+      "src": "scene-astrolabe.jpg",
+      "alt": "天球 · 三千世界"
     },
     {
-      "src": "umbrella.jpg",
-      "alt": "旧剪辑 · 风中游鲤"
+      "src": "scene-curtain.jpg",
+      "alt": "剧场 · 月下谢幕"
     },
     {
-      "src": "wheels.jpg",
-      "alt": "旧剪辑 · 回到轨道"
+      "src": "scene-pagoda.jpg",
+      "alt": "高塔 · 万家灯火"
     },
     {
-      "src": "evening-lamps.jpg",
-      "alt": "旧剪辑 · 隔水相望"
+      "src": "scene-stairway.jpg",
+      "alt": "山巅 · 灯阶与月"
     },
     {
-      "src": "sky-road.jpg",
-      "alt": "旧剪辑 · 风筝越过塔尖"
+      "src": "scene-rendezvous.jpg",
+      "alt": "独奏 · 双车交会"
     },
     {
-      "src": "clock-bridge.jpg",
-      "alt": "旧剪辑 · 电车追着落日"
+      "src": "scene-resonance.jpg",
+      "alt": "独奏 · 穿过钟心"
     }
   ],
-  "frameCount": 4348
+  "incoming": {
+    "id": "progress-5277-18f5efda6ee61440",
+    "label": "声の行方 · 全三维重构",
+    "description": "最新桌面剪辑已可播放，高清原文件正在同步。",
+    "poster": "cover.jpg",
+    "seconds": 175.9,
+    "frames": 5277,
+    "bytes": 149470990,
+    "filename": "千本桜-初音重构版-5277帧-在线版.mp4",
+    "silent": false,
+    "instant": true,
+    "stream": {
+      "src": "stream/1c3fd9b300a4ba87408266578f352258a5b90276.m3u8",
+      "codec": "640029",
+      "bytes": 149469623,
+      "parts": 44
+    }
+  },
+  "frameCount": 5277
 }
