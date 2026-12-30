@@ -1,25 +1,25 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-30T13:53:20+08:00",
+  "updated": "2026-12-30T13:55:30+08:00",
   "versions": [
     {
-      "id": "progress-5733-18f5f1e43bb5d9c8",
+      "id": "progress-5827-18f5f237fde0f444",
       "label": "声の行方 · 全三维重构",
-      "description": "从朱桥和晨车出发。当前已收录 03:11.10。",
-      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-5733f-7bee833ed1-1080p30.mp4",
+      "description": "从朱桥和晨车出发。当前已收录 03:14.23。",
+      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-5827f-34b0853629-1080p30.mp4",
       "poster": "cover.jpg",
-      "seconds": 191.1,
-      "frames": 5733,
-      "bytes": 453730895,
-      "filename": "千本桜-初音重构版-5733帧.mp4",
+      "seconds": 194.23333,
+      "frames": 5827,
+      "bytes": 461293980,
+      "filename": "千本桜-初音重构版-5827帧.mp4",
       "silent": false,
-      "revision": "7bee833ed1",
-      "sha256": "sha256:876f37c5c8bd43651f2bb149eab22244bf3dee030ad8dc3473feefe8c9631324",
+      "revision": "34b0853629",
+      "sha256": "sha256:35aa62d2773386bad300524273295676dd5561225e9a59ec58f63475a42c2923",
       "stream": {
-        "src": "stream/53b5d7b587fd6a614bee5680b2a0179e9d62a359.m3u8",
+        "src": "stream/aba9606dabfbbeb995a04d46694ccf5a1abd0c23.m3u8",
         "codec": "640029",
-        "bytes": 162899604,
+        "bytes": 165655330,
         "parts": 48
       }
     },
@@ -102,23 +102,5 @@
       "alt": "独奏 · 穿过钟心"
     }
   ],
-  "incoming": {
-    "id": "progress-5827-18f5f237fde0f444",
-    "label": "声の行方 · 全三维重构",
-    "description": "最新桌面剪辑已可播放，高清原文件正在同步。",
-    "poster": "cover.jpg",
-    "seconds": 194.23333,
-    "frames": 5827,
-    "bytes": 165656697,
-    "filename": "千本桜-初音重构版-5827帧-在线版.mp4",
-    "silent": false,
-    "instant": true,
-    "stream": {
-      "src": "stream/aba9606dabfbbeb995a04d46694ccf5a1abd0c23.m3u8",
-      "codec": "640029",
-      "bytes": 165655330,
-      "parts": 48
-    }
-  },
   "frameCount": 5827
 }
