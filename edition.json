@@ -1,25 +1,25 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-30T17:40:40+08:00",
+  "updated": "2026-12-30T17:43:32+08:00",
   "versions": [
     {
-      "id": "progress-6590-18f5fe66e44bdd60",
+      "id": "progress-6684-18f5fe9f5a9b7808",
       "label": "声の行方 · 全三维重构",
-      "description": "从朱桥和晨车出发。当前已收录 03:39.67。",
-      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-6590f-65b8239ebb-1080p30.mp4",
+      "description": "从朱桥和晨车出发。当前已收录 03:42.80。",
+      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-6684f-76e40081dc-1080p30.mp4",
       "poster": "cover.jpg",
-      "seconds": 219.66667,
-      "frames": 6590,
-      "bytes": 542396058,
-      "filename": "千本桜-初音重构版-6590帧.mp4",
+      "seconds": 222.8,
+      "frames": 6684,
+      "bytes": 549465304,
+      "filename": "千本桜-初音重构版-6684帧.mp4",
       "silent": false,
-      "revision": "65b8239ebb",
-      "sha256": "sha256:55adfdc2128c40e57d11421fbb44f5fd6b0ca46f32ac903105af39be4776a867",
+      "revision": "76e40081dc",
+      "sha256": "sha256:3ddeca98f26280b21d9c9a2cad9afbcb244ac3a626611cbfe934aca85905c131",
       "stream": {
-        "src": "stream/1ed685df5d3e85746a2807d5c0cf8b1489a5314e.m3u8",
+        "src": "stream/bf873954c4c851bea0962cc334dbbc3e882f063b.m3u8",
         "codec": "640029",
-        "bytes": 187989204,
+        "bytes": 190753389,
         "parts": 55
       }
     },
@@ -114,23 +114,5 @@
       "alt": "尾奏 · 桨轮与晨光"
     }
   ],
-  "incoming": {
-    "id": "progress-6684-18f5fe9f5a9b7808",
-    "label": "声の行方 · 全三维重构",
-    "description": "最新桌面剪辑已可播放，高清原文件正在同步。",
-    "poster": "cover.jpg",
-    "seconds": 222.8,
-    "frames": 6684,
-    "bytes": 190754756,
-    "filename": "千本桜-初音重构版-6684帧-在线版.mp4",
-    "silent": false,
-    "instant": true,
-    "stream": {
-      "src": "stream/bf873954c4c851bea0962cc334dbbc3e882f063b.m3u8",
-      "codec": "640029",
-      "bytes": 190753389,
-      "parts": 55
-    }
-  },
   "frameCount": 6684
 }
