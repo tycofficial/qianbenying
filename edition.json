@@ -1,26 +1,25 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-30T18:26:06+08:00",
+  "updated": "2026-12-30T21:23:48+08:00",
   "versions": [
     {
-      "id": "progress-7574-18f600ccda3ce2ac",
-      "label": "声の行方 · 全三维重构",
-      "description": "从朱桥和晨车出发。当前已收录 04:12.47。",
-      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-7574f-f4b0902c0c-1080p30.mp4",
+      "id": "master-7574-18f605a94d8290b4",
+      "label": "声の行方 · 完整版",
+      "description": "晨车越过朱桥，一封信穿行灯市。俯瞰时，整座城开成一朵樱。",
+      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Letter-7574f-1080p30.mp4",
       "poster": "cover.jpg",
       "seconds": 252.46667,
       "frames": 7574,
-      "bytes": 618992760,
-      "filename": "千本桜-初音重构版-7574帧.mp4",
+      "bytes": 620379810,
+      "filename": "千本桜-声の行方-完整版.mp4",
       "silent": false,
-      "revision": "f4b0902c0c",
-      "sha256": "sha256:26f8cd7836e1bac23463c7dff3f0ef60262e25cbe02050fe301b0a438f43385f",
+      "sha256": "sha256:952f66b760017238adebaa262641268212e57fd11f444a0fb97f47cb048336e9",
       "stream": {
-        "src": "stream/538416f000614187ed8447819630febaafa2885b.m3u8",
+        "src": "stream/099d6957d7da8cbdadc382ea4119cb2924897020.m3u8",
         "codec": "640029",
-        "bytes": 213824807,
-        "parts": 63
+        "bytes": 189992819,
+        "parts": 64
       }
     },
     {
