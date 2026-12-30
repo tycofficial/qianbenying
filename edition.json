@@ -1,7 +1,7 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-30T13:59:36+08:00",
+  "updated": "2026-12-30T14:02:54+08:00",
   "versions": [
     {
       "id": "progress-5920-18f5f269f23d2cd4",
@@ -102,5 +102,23 @@
       "alt": "独奏 · 穿过钟心"
     }
   ],
-  "frameCount": 5920
+  "incoming": {
+    "id": "progress-6014-18f5f2bee1afdca4",
+    "label": "声の行方 · 全三维重构",
+    "description": "最新桌面剪辑已可播放，高清原文件正在同步。",
+    "poster": "cover.jpg",
+    "seconds": 200.46667,
+    "frames": 6014,
+    "bytes": 171139214,
+    "filename": "千本桜-初音重构版-6014帧-在线版.mp4",
+    "silent": false,
+    "instant": true,
+    "stream": {
+      "src": "stream/83f66d555fbe2729db17174cbbef2777c486c73c.m3u8",
+      "codec": "640029",
+      "bytes": 171137847,
+      "parts": 50
+    }
+  },
+  "frameCount": 6014
 }
