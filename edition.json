@@ -1,26 +1,26 @@
 {
   "title": "千本桜 · 声の行方",
   "total": 252.46754,
-  "updated": "2026-12-30T13:40:06+08:00",
+  "updated": "2026-12-30T13:42:03+08:00",
   "versions": [
     {
-      "id": "progress-5464-18f5f14f14f941c0",
+      "id": "progress-5553-18f5f180be5c05b4",
       "label": "声の行方 · 全三维重构",
-      "description": "从朱桥和晨车出发。当前已收录 03:02.13。",
-      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-5464f-d927fad0cc-1080p30.mp4",
+      "description": "从朱桥和晨车出发。当前已收录 03:05.10。",
+      "src": "https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Progress-5553f-d84a617947-1080p30.mp4",
       "poster": "cover.jpg",
-      "seconds": 182.13333,
-      "frames": 5464,
-      "bytes": 426572964,
-      "filename": "千本桜-初音重构版-5464帧.mp4",
+      "seconds": 185.1,
+      "frames": 5553,
+      "bytes": 433708023,
+      "filename": "千本桜-初音重构版-5553帧.mp4",
       "silent": false,
-      "revision": "d927fad0cc",
-      "sha256": "sha256:223c541e8a921b5ce951f5eb6dce9c36df88ae41772ec98078150c40ee3b11d0",
+      "revision": "d84a617947",
+      "sha256": "sha256:7b066be567b98a7dcaa3033f2a6c5976464f36a7317a93ec8176a9b6913cd21c",
       "stream": {
-        "src": "stream/6b9e9ac80e933e20ab876f1e6f0ed7dacf6af8c2.m3u8",
+        "src": "stream/f3f2bc3a2363a3b1cb6c722b2f7b97262c715df2.m3u8",
         "codec": "640029",
-        "bytes": 154956958,
-        "parts": 45
+        "bytes": 157593421,
+        "parts": 46
       }
     },
     {
@@ -102,23 +102,5 @@
       "alt": "独奏 · 穿过钟心"
     }
   ],
-  "incoming": {
-    "id": "progress-5553-18f5f180be5c05b4",
-    "label": "声の行方 · 全三维重构",
-    "description": "最新桌面剪辑已可播放，高清原文件正在同步。",
-    "poster": "cover.jpg",
-    "seconds": 185.1,
-    "frames": 5553,
-    "bytes": 157594788,
-    "filename": "千本桜-初音重构版-5553帧-在线版.mp4",
-    "silent": false,
-    "instant": true,
-    "stream": {
-      "src": "stream/f3f2bc3a2363a3b1cb6c722b2f7b97262c715df2.m3u8",
-      "codec": "640029",
-      "bytes": 157593421,
-      "parts": 46
-    }
-  },
   "frameCount": 5553
 }
