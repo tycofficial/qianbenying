@@ -2,27 +2,28 @@
   "title": "千本桜 · 花信",
   "duration": 243.0,
   "total": 252.46754,
-  "frameCount": 2180,
+  "frameCount": 2478,
   "versions": [
     {
-      "id": "hibiki-2180-18f6593a22e67fc0",
-      "frames": 2180,
-      "seconds": 72.66667,
+      "id": "hibiki-2478-18f65b0a73d30f08",
+      "frames": 2478,
+      "seconds": 82.6,
       "poster": "hana-express.jpg",
       "silent": false,
       "master": false,
       "label": "花信 · 最新进度",
-      "filename": "千本桜-花信-2180帧.mp4",
-      "bytes": 61108730,
+      "filename": "千本桜-花信-2478帧.mp4",
+      "bytes": 69618152,
       "instant": true,
-      "description": "新版已放映至 01:12.67。按桌面剪辑更新，含原曲。完整前作可在下方选择。",
+      "description": "新版已放映至 01:22.60。按桌面剪辑更新，含原曲。完整前作可在下方选择。",
       "stream": {
-        "src": "stream/c841a68ef6a5c27376bc9320606e90b8fa9b0357.m3u8",
+        "src": "stream/cd11bad2d02c1caa9384d6fcb6e6b1f65e800ac5.m3u8",
         "codec": "640029",
-        "bytes": 61107363,
-        "parts": 18,
+        "bytes": 69616785,
+        "parts": 20,
         "shelf": "hanadayori",
         "pages": [
+          "0dd3045f0f35c3ad8e98f3991b24fa8f6766ad9d.m4s",
           "1199d0d0c83e7c8dbb426d342d42561a45da62e5.m4s",
           "2130dfa5b3e98e58a0d1ede729e9d94e3443bac0.m4s",
           "2c0e4c90388a914ea6b59dd6f4ff916881be90c6.m4s",
@@ -34,6 +35,7 @@
           "7ee58a669514b996f86c11ba92383e6aac501817.m4s",
           "82a067252cfa77677fba1bbf26ec9e32d3bcaedd.m4s",
           "9c271568054731ccced59ea15a18940cfc71603e.m4s",
+          "ba48d62bccf2f57e4a6b02cdb77d7b11cd5dff53.m4s",
           "c8bbddd9eeb5b466cf0e6986d2cc6254a55fe312.m4s",
           "e059a22b76577bd63c356d702125be0b9f5b6e02.m4s",
           "e1e5f5fe919c98dd089a570fc53210c4b332046f.m4s",
@@ -135,5 +137,5 @@
       "alt": "客车 · 春风"
     }
   ],
-  "updated": "2026-12-31T21:24:14+08:00"
+  "updated": "2026-12-31T21:55:41+08:00"
 }
