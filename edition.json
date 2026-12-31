@@ -2,25 +2,25 @@
   "title": "千本桜 · 花信",
   "duration": 243.0,
   "total": 252.46754,
-  "frameCount": 976,
+  "frameCount": 1070,
   "versions": [
     {
-      "id": "hibiki-0976-18f653c66b0c76c0",
-      "frames": 976,
-      "seconds": 32.53333,
+      "id": "hibiki-1070-18f653f56a2fcc14",
+      "frames": 1070,
+      "seconds": 35.66667,
       "poster": "hana-express.jpg",
       "silent": false,
       "master": false,
       "label": "花信 · 最新进度",
-      "filename": "千本桜-花信-0976帧.mp4",
-      "bytes": 26761108,
+      "filename": "千本桜-花信-1070帧.mp4",
+      "bytes": 29476268,
       "instant": true,
-      "description": "新版已放映至 00:32.53。按桌面剪辑更新，含原曲。完整前作可在下方选择。",
+      "description": "新版已放映至 00:35.67。按桌面剪辑更新，含原曲。完整前作可在下方选择。",
       "stream": {
-        "src": "stream/6045f8f08b7d1f819210699ef24aad3444152e12.m3u8",
+        "src": "stream/0113f6f154e5db59fc15517246f9693c95a3e732.m3u8",
         "codec": "640029",
-        "bytes": 26759741,
-        "parts": 8
+        "bytes": 29474901,
+        "parts": 9
       }
     },
     {
@@ -113,5 +113,5 @@
       "alt": "客车 · 春风"
     }
   ],
-  "updated": "2026-12-31T19:42:26+08:00"
+  "updated": "2026-12-31T19:44:18+08:00"
 }
