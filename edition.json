@@ -1,8 +1,28 @@
 {
-  "title": "千本桜 · 声の行方",
+  "title": "千本桜 · 花信",
+  "duration": 243.0,
   "total": 252.46754,
-  "updated": "2026-12-30T21:23:48+08:00",
+  "frameCount": 795,
   "versions": [
+    {
+      "id": "hibiki-0795-18f6536f5045a750",
+      "frames": 795,
+      "seconds": 26.5,
+      "poster": "hana-express.jpg",
+      "silent": false,
+      "master": false,
+      "label": "花信 · 最新进度",
+      "filename": "千本桜-花信-0795帧.mp4",
+      "bytes": 21931477,
+      "instant": true,
+      "description": "新版已放映至 00:26.50。按桌面剪辑更新，含原曲。完整前作可在下方选择。",
+      "stream": {
+        "src": "stream/190b1d149762d48ae7c885822c6ea5bdcd749a23.m3u8",
+        "codec": "640029",
+        "bytes": 21930110,
+        "parts": 7
+      }
+    },
     {
       "id": "master-7574-18f605a94d8290b4",
       "label": "声の行方 · 完整版",
@@ -65,53 +85,29 @@
   ],
   "stills": [
     {
-      "src": "cover.jpg",
-      "alt": "序幕 · 朱桥晨车"
+      "src": "hana-express.jpg",
+      "alt": "朱桥 · 初电"
     },
     {
-      "src": "scene-jinriki.jpg",
-      "alt": "初音 · 迎风骑行"
+      "src": "hana-tokei.jpg",
+      "alt": "序 · 站钟与压印"
     },
     {
-      "src": "scene-lanterns.jpg",
-      "alt": "河岸 · 花灯初上"
+      "src": "hana-crane.jpg",
+      "alt": "屋脊 · 金鹤"
     },
     {
-      "src": "scene-astrolabe.jpg",
-      "alt": "天球 · 三千世界"
+      "src": "hana-title.jpg",
+      "alt": "题名 · 千本桜"
     },
     {
-      "src": "scene-curtain.jpg",
-      "alt": "剧场 · 月下谢幕"
+      "src": "hana-brass.jpg",
+      "alt": "踏切 · 铜铃"
     },
     {
-      "src": "scene-pagoda.jpg",
-      "alt": "高塔 · 万家灯火"
-    },
-    {
-      "src": "scene-stairway.jpg",
-      "alt": "山巅 · 灯阶与月"
-    },
-    {
-      "src": "scene-rendezvous.jpg",
-      "alt": "独奏 · 双车交会"
-    },
-    {
-      "src": "scene-resonance.jpg",
-      "alt": "独奏 · 穿过钟心"
-    },
-    {
-      "src": "scene-bloom.jpg",
-      "alt": "俯瞰 · 花开满城"
-    },
-    {
-      "src": "scene-wink.jpg",
-      "alt": "舞台 · 短暂的眨眼"
-    },
-    {
-      "src": "scene-ferry.jpg",
-      "alt": "尾奏 · 桨轮与晨光"
+      "src": "hana-seal.jpg",
+      "alt": "初音 · 来信"
     }
   ],
-  "frameCount": 7574
+  "updated": "2026-12-31T19:35:57+08:00"
 }

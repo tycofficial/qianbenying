@@ -114,10 +114,12 @@ function chosen(item,top=false){
  $('.back').src=url(item.poster);$('#watch').disabled=false;
  let d=$('#download');saveLink(d,item);d.removeAttribute('aria-disabled');
  say('#badge',item.label);say('#spec','1080p　·　30 fps　·　'+mb(item.bytes)+(item.silent?'　·　无声':'　·　立体声'));
- say('#time',info);say('#release',Math.abs(edition.total-item.seconds)<.05?'全曲收录':'已收录 '+info);
- say('#span','全曲 '+dur(edition.total));
- let t=Math.min(item.seconds*100/edition.total,100);$('#track b').style.width=t+'%';
- $('#track').setAttribute('aria-valuenow',t.toFixed(2));$('#track').setAttribute('aria-valuetext',info+' / '+dur(edition.total));
+ const cut=item.id.startsWith('hibiki-'),span=cut?(edition.duration||edition.total):edition.total;
+ $('.sub').textContent=cut?'花信':(item.id.startsWith('original-')?'四季器物志':'声の行方');
+ say('#time',info);say('#release',cut?(item.master?'正式完成':'最新画面 '+info):Math.abs(span-item.seconds)<.05?'全曲收录':'已收录 '+info);
+ say('#span',cut?'全片 '+dur(span):'全曲 '+dur(span));
+ let t=Math.min(item.seconds*100/span,100);$('#track b').style.width=t+'%';
+ $('#track').setAttribute('aria-valuenow',t.toFixed(2));$('#track').setAttribute('aria-valuetext',info+' / '+dur(span));
  document.querySelectorAll('.select').forEach((b,i)=>{b.textContent=i===j?'当前版本':'切换版本';b.className='select '+(i===j?'selected':'link');b.disabled=i===j;b.setAttribute('aria-pressed',String(i===j))});
  if(top){$('#show').scrollIntoView({block:'start'});$('#watch').focus({preventScroll:true})}
 }
@@ -340,7 +342,7 @@ async function update(manual=false){
   let prev=lastMirror;
   try{prev=Math.max(prev,Number(localStorage.getItem('film-check-v3'))||0)}catch{}
   if(location.hostname==='tycofficial.github.io'&&now>cooldown&&
-    (manual||!edition||edition.versions[0]?.id.startsWith('progress-')||now-Date.parse(edition.updated)<7200000)&&
+    (manual||!edition||(edition.versions[0]?.instant||edition.versions[0]?.id.startsWith('progress-'))||now-Date.parse(edition.updated)<7200000)&&
     (manual?now-prev>12000:now-prev>74000)){
     lastMirror=now;
     try{localStorage.setItem('film-check-v3',String(now))}catch{}
