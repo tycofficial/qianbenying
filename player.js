@@ -26,7 +26,7 @@ function validate(d){
  }
  if(!(d.total>0&&Number.isFinite(d.total))||!Number.isFinite(Date.parse(d.updated))||!Array.isArray(d.versions)||!Array.isArray(d.stills))throw Error('无影片');
  for(const v of d.versions){if(!v.instant)url(v.src);else if(!v.stream||v.src||!v.filename.endsWith('.mp4'))throw Error('进度数据');if(v.preview)url(v.preview);if(v.stream&&(!/^stream\/[0-9a-f]{40}\.m3u8$/.test(v.stream.src)||!/^[0-9A-F]{6}$/.test(v.stream.codec)||!(v.stream.parts>0&&v.stream.parts<150)))throw Error('播放地址');url(v.poster);if(!v.id||!v.label||!(Number.isFinite(v.seconds)&&v.seconds>0&&v.seconds<=d.total+.05&&v.bytes>0))throw Error('清单不全')}
- d.stills.forEach(i=>url(i.src));return d
+ d.stills.forEach(i=>url(i.src));return checkShelf(d)
 }
 const remote='https://api.github.com/repos/tycofficial/qianbenying/contents/';
 let reserve=0;
@@ -37,14 +37,54 @@ function approvedPart(src){
  if(!/^stream\/[0-9a-f]{40}\.(mp4|m4s|m3u8)$/.test(file))throw Error('分段路径');
  return file
 }
-async function requestAsset(src,opts,allowRepo){
+const shelf='hanadayori';
+const mediaOrigin='https://raw.githubusercontent.com/tycofficial/qianbenying/'+shelf+'/';
+let mediaUnavailableUntil=0;
+const directURL=src=>mediaOrigin+approvedPart(src);
+function checkShelf(d){
+ const v=d.versions[0];
+ if(!v.stream?.shelf)return d;
+ if(v.stream.shelf!==shelf||!/^hibiki-[0-9]{4}-[0-9a-f]{8,18}$/.test(v.id)||v.frames!==d.frameCount||
+    v.frames<1||v.frames>7290||Math.abs(v.seconds-v.frames/30)>.001||v.silent||
+    (v.instant&&(v.bytes<v.stream.bytes||v.bytes>v.stream.bytes+300000))||
+    d.versions.length!==4||d.versions.slice(1).some(k=>k.stream?.shelf))throw Error('放映日期或版本不正确');
+ return d
+}
+async function limited(src,opts,ms){
+ const tmp=new AbortController(),cancel=()=>tmp.abort();
+ if(opts.signal?.aborted)throw Error('停止');
+ opts.signal?.addEventListener('abort',cancel,{once:true});
+ const id=setTimeout(cancel,ms);
+ try{return await fetch(src,{...opts,signal:tmp.signal})}
+ finally{clearTimeout(id);opts.signal?.removeEventListener('abort',cancel)}
+}
+async function requestAsset(src,opts,allowRepo,stream){
+ const path=approvedPart(src),project=stream?.shelf===shelf;
+ const onPages=!project||stream?.pages?.includes(path.slice(7));
  let r;
- try{r=await fetch(src,opts)}catch(e){if(opts.signal?.aborted||!allowRepo)throw e}
- if(r?.ok||!allowRepo||reserve<8||r&&r.status!==404)return r;
- const path=approvedPart(src);
- const q=await fetch(remote+path+'?ref=main',{signal:opts.signal,credentials:'omit',referrerPolicy:'no-referrer',headers:{Accept:'application/vnd.github.raw+json'}});
- reserve=Number(q.headers.get('x-ratelimit-remaining')||0);
- return q
+ if(onPages){
+  try{r=await fetch(src,opts)}catch(e){if(opts.signal?.aborted||!project&&!allowRepo)throw e}
+  if(r?.ok)return r;
+  if(!project&&(!allowRepo||reserve<8||r&&r.status!==404))return r
+ }
+ async function raw(){
+  try{
+   const q=await limited(directURL(src),{...opts,credentials:'omit',referrerPolicy:'no-referrer'},4500);
+   if(q.ok)return q
+  }catch(e){if(opts.signal?.aborted)throw e}
+  mediaUnavailableUntil=Date.now()+180000
+ }
+ let attempted=false;
+ if(project&&Date.now()>=mediaUnavailableUntil){
+  attempted=true;r=await raw();if(r?.ok)return r
+ }
+ try{
+  const q=await fetch(remote+path+'?ref='+(project?shelf:'main'),{signal:opts.signal,cache:opts.cache,credentials:'omit',referrerPolicy:'no-referrer',headers:{Accept:'application/vnd.github.raw+json'}});
+  reserve=Number(q.headers.get('x-ratelimit-remaining')||0);
+  if(reserve<8)cooldown=Date.now()+900000;
+  if(q.ok||!project||attempted)return q
+ }catch(e){if(opts.signal?.aborted||!project||attempted)throw e}
+ return raw()
 }
 let saving=null;
 function saveLink(a,v){
@@ -69,7 +109,7 @@ async function collect(v){
    op.signal.addEventListener('abort',halt,{once:true});
    const alarm=setTimeout(halt,28000);
    try{
-    const r=await requestAsset(src,{signal:one.signal,cache:k?'reload':'default'},v.fromRepo);
+    const r=await requestAsset(src,{signal:one.signal,cache:k?'reload':'default'},v.fromRepo,v.stream);
     if(!r.ok)throw Error('传输中断');
     const buf=await r.arrayBuffer();
     if(buf.byteLength<64||buf.byteLength>9000000)throw Error('片段太短');
@@ -163,13 +203,20 @@ function screen(item){
  if(!stream)return direct();
  vid.onerror=direct;
  const mime='video/mp4; codecs="avc1.'+stream.codec+',mp4a.40.2"';
- if(vid.canPlayType('application/vnd.apple.mpegurl')){
+ const Source=window.MediaSource||window.ManagedMediaSource;
+ if(!stream.shelf&&vid.canPlayType('application/vnd.apple.mpegurl')){
   vid.src=url(stream.src);vid.play().catch(e=>{if(e.name==='NotSupportedError')direct()});return
  }
- if(!window.MediaSource||!MediaSource.isTypeSupported(mime))return direct();
+ if(!Source||!Source.isTypeSupported(mime)){
+  if(stream.shelf&&vid.canPlayType('application/vnd.apple.mpegurl')){
+   vid.src=directURL(url(stream.src));vid.play().catch(e=>{if(e.name==='NotSupportedError')direct()});return
+  }
+  return direct()
+ }
  let media;
  try{
-  media=new MediaSource();objectURL=URL.createObjectURL(media);vid.src=objectURL
+  if(!window.MediaSource&&window.ManagedMediaSource)vid.disableRemotePlayback=true;
+  media=new Source();objectURL=URL.createObjectURL(media);vid.src=objectURL
  }catch{return direct()}
  async function fetchOne(src,asText=false){
   for(let j=0;j<2;j++){
@@ -177,7 +224,7 @@ function screen(item){
    const req=new AbortController();pending=req;
    const timer=setTimeout(()=>req.abort(),j?30000:18000);
    try{
-    const r=await requestAsset(src,{signal:req.signal,credentials:'same-origin',cache:j?'reload':'default'},item.fromRepo);
+    const r=await requestAsset(src,{signal:req.signal,credentials:'same-origin',cache:j?'reload':'default'},item.fromRepo,item.stream);
     if(!r.ok)throw Error('网络');
     const body=asText?await r.text():await r.arrayBuffer();
     if(asText?!body.startsWith('#EXTM3U'):body.byteLength<100)throw Error('片段不完整');
@@ -292,7 +339,7 @@ function notify(){
  if(!waiting)return;
  const box=$('#notice');box.replaceChildren(document.createTextNode('新片段已就绪。'),button('','查看新版',()=>{if(waiting&&!theater.open)render(waiting)}));box.hidden=false
 }
-let lastMirror=0,cooldown=0;
+let lastMirror=0,cooldown=0,lastBranch=0;
 function syncStatus(ok){
  const badge=$('#sync');badge.toggleAttribute('data-idle',!ok);
  badge.textContent=ok?'自动同步':'等待重连';
@@ -308,6 +355,8 @@ async function update(manual=false){
   if(prev){
    const delta=Date.parse(d.updated)-Date.parse(prev.updated);
    if(delta<0)return;
+   const last=prev.versions[0],next=d.versions[0];
+   if(last?.id?.startsWith('hibiki-')&&(next.frames<last.frames||last.master&&!next.master))return;
    if(!delta&&prev.versions[0]?.id===d.versions[0]?.id&&prev.versions.length===d.versions.length&&prev.versions[0]?.instant===d.versions[0]?.instant){
     if(!repo)for(const v of prev.versions)v.fromRepo=false;
     return
@@ -322,7 +371,7 @@ async function update(manual=false){
   const controller=new AbortController(),alarm=setTimeout(()=>controller.abort(),repo?8500:10500);
   try{
    const slot=manual?Date.now():Math.floor(Date.now()/15000);
-   const src=repo?remote+'edition.json?ref=main':'./edition.json?at='+slot;
+   const src=repo?remote+'edition.json?ref='+shelf:'./edition.json?at='+slot;
    const r=await fetch(src,{cache:'no-store',signal:controller.signal,credentials:'omit',referrerPolicy:'no-referrer',headers:repo?{Accept:'application/vnd.github.raw+json'}:{}});
    if(repo){
     reserve=Number(r.headers.get('x-ratelimit-remaining')||0);
@@ -337,6 +386,17 @@ async function update(manual=false){
  try{
   const now=Date.now();
   const todo=[read(false)];
+  if(location.hostname==='tycofficial.github.io'&&(manual||now-lastBranch>29000)&&now>=mediaUnavailableUntil){
+   lastBranch=now;
+   todo.push((async()=>{
+    try{
+     const q=await limited(mediaOrigin+'edition.json?at='+Math.floor(now/30000),{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'},4500);
+     if(!q.ok)throw Error('放映数据');
+     const d=await q.json();if(d.versions[0]?.stream?.shelf!==shelf)return;
+     accept(d,true);ok=true
+    }catch{mediaUnavailableUntil=Date.now()+180000}
+   })())
+  }
   // Query public release metadata during an active edit only. No visitor
   // credentials. The self-hosted copy remains the primary source.
   let prev=lastMirror;
