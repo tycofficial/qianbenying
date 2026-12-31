@@ -2,25 +2,25 @@
   "title": "千本桜 · 花信",
   "duration": 243.0,
   "total": 252.46754,
-  "frameCount": 2940,
+  "frameCount": 3223,
   "versions": [
     {
-      "id": "hibiki-2940-18f65ddc990d7c0c",
-      "frames": 2940,
-      "seconds": 98.0,
+      "id": "hibiki-3223-18f65f3d77aad714",
+      "frames": 3223,
+      "seconds": 107.43333,
       "poster": "hana-express.jpg",
       "silent": false,
       "master": false,
       "label": "花信 · 最新进度",
-      "filename": "千本桜-花信-2940帧.mp4",
-      "bytes": 82940512,
+      "filename": "千本桜-花信-3223帧.mp4",
+      "bytes": 91082324,
       "instant": true,
-      "description": "新版已放映至 01:38.00。按桌面剪辑更新，含原曲。完整前作可在下方选择。",
+      "description": "新版已放映至 01:47.43。按桌面剪辑更新，含原曲。完整前作可在下方选择。",
       "stream": {
-        "src": "stream/8c5d14a648b15113e0bb8b18c2543628e62f15ee.m3u8",
+        "src": "stream/a6ff13b297f3e891fbcc738c9b487a7980d56c58.m3u8",
         "codec": "640029",
-        "bytes": 82939145,
-        "parts": 24,
+        "bytes": 91080957,
+        "parts": 27,
         "shelf": "hanadayori",
         "pages": [
           "0dd3045f0f35c3ad8e98f3991b24fa8f6766ad9d.m4s",
@@ -35,12 +35,15 @@
           "4ae780d20e3c5d20b20072ddafd884d82283751b.m4s",
           "556d4a18ee95d36de8b57f132c66a3a37a586024.m4s",
           "612859595f759099cf1aa4fe5d2b0b41916628b7.m4s",
+          "6c0041caf5e8b9f56839c8215c8ec99e14ae8c71.m4s",
           "6dd38b5996e697b1ca2ccf29c874ed77199ffab3.mp4",
+          "7cdfed5779666520749f2eef08affccec74aca64.m4s",
           "7ee58a669514b996f86c11ba92383e6aac501817.m4s",
           "82a067252cfa77677fba1bbf26ec9e32d3bcaedd.m4s",
           "9c271568054731ccced59ea15a18940cfc71603e.m4s",
           "ba48d62bccf2f57e4a6b02cdb77d7b11cd5dff53.m4s",
           "c8bbddd9eeb5b466cf0e6986d2cc6254a55fe312.m4s",
+          "cb1322c244aca15f6af496f8b1b1b62cf0a48ec6.m4s",
           "e059a22b76577bd63c356d702125be0b9f5b6e02.m4s",
           "e1e5f5fe919c98dd089a570fc53210c4b332046f.m4s",
           "e47ed6291bdbb8d741b030d3d89a1a98f32e9294.m4s",
@@ -141,5 +144,5 @@
       "alt": "客车 · 春风"
     }
   ],
-  "updated": "2026-12-31T22:46:52+08:00"
+  "updated": "2026-12-31T23:14:21+08:00"
 }
