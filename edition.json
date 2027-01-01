@@ -2,25 +2,25 @@
   "title": "千本桜 · 花信",
   "duration": 243.0,
   "total": 252.46754,
-  "frameCount": 5371,
+  "frameCount": 5553,
   "versions": [
     {
-      "id": "hibiki-5371-18f68890361b4758",
-      "frames": 5371,
-      "seconds": 179.03333,
+      "id": "hibiki-5553-18f68aeb33db4dc8",
+      "frames": 5553,
+      "seconds": 185.1,
       "poster": "hana-express.jpg",
       "silent": false,
       "master": false,
       "label": "花信 · 最新进度",
-      "filename": "千本桜-花信-5371帧.mp4",
-      "bytes": 151138436,
+      "filename": "千本桜-花信-5553帧.mp4",
+      "bytes": 156301239,
       "instant": true,
-      "description": "新版已放映至 02:59.03。按桌面剪辑更新，含原曲。完整前作可在下方选择。",
+      "description": "新版已放映至 03:05.10。按桌面剪辑更新，含原曲。完整前作可在下方选择。",
       "stream": {
-        "src": "stream/c90f22c35f675c1377ae69fbbe848b7a8d682043.m3u8",
+        "src": "stream/0c8b8e15935e26e98b9662c9bcb2d797da359031.m3u8",
         "codec": "640029",
-        "bytes": 151137069,
-        "parts": 44,
+        "bytes": 156299872,
+        "parts": 46,
         "shelf": "hanadayori",
         "pages": [
           "0dd3045f0f35c3ad8e98f3991b24fa8f6766ad9d.m4s",
@@ -39,7 +39,6 @@
           "4ae780d20e3c5d20b20072ddafd884d82283751b.m4s",
           "4cfa64193dc052df9d4e2b172251c5b0ed5571b2.m4s",
           "556d4a18ee95d36de8b57f132c66a3a37a586024.m4s",
-          "612859595f759099cf1aa4fe5d2b0b41916628b7.m4s",
           "625977c4ab2db9620815f505ca0ed0531bb378e6.m4s",
           "6c0041caf5e8b9f56839c8215c8ec99e14ae8c71.m4s",
           "6dd38b5996e697b1ca2ccf29c874ed77199ffab3.mp4",
@@ -59,10 +58,8 @@
           "da704e7e0b001df031a387f08cf76d7a923fbfe9.m4s",
           "db9ad6a740fe50b2da6cab11930727de38d1c23b.m4s",
           "e059a22b76577bd63c356d702125be0b9f5b6e02.m4s",
-          "e1e5f5fe919c98dd089a570fc53210c4b332046f.m4s",
           "e47ed6291bdbb8d741b030d3d89a1a98f32e9294.m4s",
           "e6b66505a3ece4bc0cb0e82a45025df62382f824.m4s",
-          "ea8ebb70e00f8c7f1f153c1c858383ed928a39f5.m4s",
           "f147af4dd724849c6b0b4779953e2d6538dd06fd.m4s",
           "f64dbf1291d5f01706178036082779204cbd548d.m4s",
           "f76ed83d8dbcb215d40ad98911d91f2648ee5bc3.m4s",
@@ -239,7 +236,25 @@
       "alt": "舟灯 · 晨光",
       "frame": 5023,
       "thumb": "hana-ferry-tile.jpg"
+    },
+    {
+      "src": "hana-platform.jpg",
+      "alt": "月台 · 追电车",
+      "frame": 5339,
+      "thumb": "hana-platform-tile.jpg"
+    },
+    {
+      "src": "hana-gallop.jpg",
+      "alt": "夜市 · 双骏",
+      "frame": 5403,
+      "thumb": "hana-gallop-tile.jpg"
+    },
+    {
+      "src": "hana-stage.jpg",
+      "alt": "人形戏 · 刀与扇",
+      "frame": 5517,
+      "thumb": "hana-stage-tile.jpg"
     }
   ],
-  "updated": "2027-01-01T11:57:47+08:00"
+  "updated": "2027-01-01T12:43:31+08:00"
 }
