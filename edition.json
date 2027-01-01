@@ -5,7 +5,7 @@
   "frameCount": 7574,
   "versions": [
     {
-      "id": "hibiki-7574-18f6abf9ed77331c",
+      "id": "hibiki-7574-18f6ac888f39f930",
       "frames": 7574,
       "seconds": 252.46667,
       "poster": "hana-express.jpg",
@@ -13,13 +13,13 @@
       "master": false,
       "label": "花信 · 最新进度",
       "filename": "千本桜-花信-7574帧.mp4",
-      "bytes": 212485220,
+      "bytes": 212462250,
       "instant": true,
       "description": "晨潮与夜樱，全曲版正在进行最后校色。",
       "stream": {
-        "src": "stream/2efb2e0b2f8b8d9f839389954c2bc576827f8981.m3u8",
+        "src": "stream/354ad92a35e3af55fecebb9e2905dc24d1a69a25.m3u8",
         "codec": "640029",
-        "bytes": 212483853,
+        "bytes": 212460883,
         "parts": 63,
         "shelf": "hanadayori",
         "pages": [
@@ -378,5 +378,5 @@
       "thumb": "hana-stars-tile.jpg"
     }
   ],
-  "updated": "2027-01-01T22:41:18+08:00"
+  "updated": "2027-01-01T22:50:07+08:00"
 }
