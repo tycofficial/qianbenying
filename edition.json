@@ -2,32 +2,31 @@
   "title": "千本桜 · 花信",
   "duration": 243.0,
   "total": 252.46754,
-  "frameCount": 6201,
+  "frameCount": 6496,
   "versions": [
     {
-      "id": "hibiki-6201-18f69313019511e8",
-      "frames": 6201,
-      "seconds": 206.7,
+      "id": "hibiki-6496-18f697c3ce94dae8",
+      "frames": 6496,
+      "seconds": 216.53333,
       "poster": "hana-express.jpg",
       "silent": false,
       "master": false,
       "label": "花信 · 最新进度",
-      "filename": "千本桜-花信-6201帧.mp4",
-      "bytes": 174957432,
+      "filename": "千本桜-花信-6496帧.mp4",
+      "bytes": 183341356,
       "instant": true,
-      "description": "新版已放映至 03:26.70。按桌面剪辑更新，含原曲。完整前作可在下方选择。",
+      "description": "新版已放映至 03:36.53。按桌面剪辑更新，含原曲。完整前作可在下方选择。",
       "stream": {
-        "src": "stream/1316cecd1679d58a5e1f9a69181efb60b4471c71.m3u8",
+        "src": "stream/26b0b75db1c4f00e8289dc54d90d0229acef3d56.m3u8",
         "codec": "640029",
-        "bytes": 174956065,
-        "parts": 51,
+        "bytes": 183339989,
+        "parts": 54,
         "shelf": "hanadayori",
         "pages": [
           "0dd3045f0f35c3ad8e98f3991b24fa8f6766ad9d.m4s",
           "1199d0d0c83e7c8dbb426d342d42561a45da62e5.m4s",
           "20d236c541d5a88ef4c40e00885f4209b7905cc1.m4s",
           "2130dfa5b3e98e58a0d1ede729e9d94e3443bac0.m4s",
-          "2f04b531e452992c3e47b48970bbb2319d140fbe.m4s",
           "2fdc8f7d4d0167ce5d8013d2752bd880ce49b428.m4s",
           "315e633aca13485955a5b2474f364da9681c3dce.m4s",
           "353123cbb203582e5b0760e8cd5587a18ee1eb98.m4s",
@@ -43,13 +42,10 @@
           "6c0041caf5e8b9f56839c8215c8ec99e14ae8c71.m4s",
           "6dd38b5996e697b1ca2ccf29c874ed77199ffab3.mp4",
           "7867ba59a5e50e76f037193b8bd0b3209b6dfefa.m4s",
-          "7ee58a669514b996f86c11ba92383e6aac501817.m4s",
           "82a067252cfa77677fba1bbf26ec9e32d3bcaedd.m4s",
-          "87c5d25d3670e4d2f9683fb7519613aa6803f467.m4s",
           "900be2332c76890a31da3e0648f89f30614364f0.m4s",
           "946496b6e1fb43209cec775b9b7c02a57b47f738.m4s",
           "9c271568054731ccced59ea15a18940cfc71603e.m4s",
-          "a3f235693e5e240092e05f1458fe25f9f6a9f1ca.m4s",
           "ba48d62bccf2f57e4a6b02cdb77d7b11cd5dff53.m4s",
           "c8bbddd9eeb5b466cf0e6986d2cc6254a55fe312.m4s",
           "cb1322c244aca15f6af496f8b1b1b62cf0a48ec6.m4s",
@@ -298,5 +294,5 @@
       "thumb": "hana-dance-tile.jpg"
     }
   ],
-  "updated": "2027-01-01T15:03:12+08:00"
+  "updated": "2027-01-01T16:29:34+08:00"
 }
