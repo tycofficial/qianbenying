@@ -2,25 +2,25 @@
   "title": "千本桜 · 花信",
   "duration": 243.0,
   "total": 252.46754,
-  "frameCount": 5553,
+  "frameCount": 6201,
   "versions": [
     {
-      "id": "hibiki-5553-18f68aeb33db4dc8",
-      "frames": 5553,
-      "seconds": 185.1,
+      "id": "hibiki-6201-18f69313019511e8",
+      "frames": 6201,
+      "seconds": 206.7,
       "poster": "hana-express.jpg",
       "silent": false,
       "master": false,
       "label": "花信 · 最新进度",
-      "filename": "千本桜-花信-5553帧.mp4",
-      "bytes": 156301239,
+      "filename": "千本桜-花信-6201帧.mp4",
+      "bytes": 174957432,
       "instant": true,
-      "description": "新版已放映至 03:05.10。按桌面剪辑更新，含原曲。完整前作可在下方选择。",
+      "description": "新版已放映至 03:26.70。按桌面剪辑更新，含原曲。完整前作可在下方选择。",
       "stream": {
-        "src": "stream/0c8b8e15935e26e98b9662c9bcb2d797da359031.m3u8",
+        "src": "stream/1316cecd1679d58a5e1f9a69181efb60b4471c71.m3u8",
         "codec": "640029",
-        "bytes": 156299872,
-        "parts": 46,
+        "bytes": 174956065,
+        "parts": 51,
         "shelf": "hanadayori",
         "pages": [
           "0dd3045f0f35c3ad8e98f3991b24fa8f6766ad9d.m4s",
@@ -254,7 +254,49 @@
       "alt": "人形戏 · 刀与扇",
       "frame": 5517,
       "thumb": "hana-stage-tile.jpg"
+    },
+    {
+      "src": "hana-umbrella.jpg",
+      "alt": "伞下 · 看灯",
+      "frame": 5589,
+      "thumb": "hana-umbrella-tile.jpg"
+    },
+    {
+      "src": "hana-airship.jpg",
+      "alt": "空邮 · 夜航",
+      "frame": 5660,
+      "thumb": "hana-airship-tile.jpg"
+    },
+    {
+      "src": "hana-letter.jpg",
+      "alt": "桥头 · 拆信",
+      "frame": 5787,
+      "thumb": "hana-letter-tile.jpg"
+    },
+    {
+      "src": "hana-ballroom.jpg",
+      "alt": "舞厅 · 月色",
+      "frame": 5853,
+      "thumb": "hana-ballroom-tile.jpg"
+    },
+    {
+      "src": "hana-sakura.jpg",
+      "alt": "樱树下 · 回眸",
+      "frame": 5957,
+      "thumb": "hana-sakura-tile.jpg"
+    },
+    {
+      "src": "hana-five-wards.jpg",
+      "alt": "俯瞰 · 满城开花",
+      "frame": 6072,
+      "thumb": "hana-five-wards-tile.jpg"
+    },
+    {
+      "src": "hana-dance.jpg",
+      "alt": "花道 · 回旋",
+      "frame": 6187,
+      "thumb": "hana-dance-tile.jpg"
     }
   ],
-  "updated": "2027-01-01T12:43:31+08:00"
+  "updated": "2027-01-01T15:03:12+08:00"
 }
