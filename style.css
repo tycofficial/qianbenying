@@ -68,6 +68,12 @@ h2{margin:0;font-size:clamp(1.4rem,2vw,1.85rem);font-weight:570;letter-spacing:.
 .cut h3{margin:0;font-size:1.1rem;font-weight:560}
 .cut p{margin:5px 0;color:#c1bec2;line-height:1.6;font-size:1rem}
 .legend{color:var(--dim)}
+.legend.hasSmallPrint{display:flex;align-items:center;gap:4px 17px;flex-wrap:wrap}
+.miniSave{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;color:#ffbeb4;font-weight:520;white-space:nowrap}
+.miniSave svg{width:16px;height:16px}
+.miniBytes{font-size:.93em;color:#d3b7b4;font-weight:400}
+.miniSave:hover,.miniSave:focus-visible,.miniSave:hover .miniBytes{color:#ffede5}
+@media(max-width:640px){.legend.hasSmallPrint{justify-content:space-between;gap:0 9px}.miniSave{min-height:44px}}
 .cutActions{margin-left:auto;gap:13px}
 .link{gap:7px;border:1px solid #ffffff24;border-radius:40px;padding:8px 16px;color:#eae9ee;white-space:nowrap}
 .selected{font-size:.88rem;letter-spacing:.03em;color:#f8aa9c}

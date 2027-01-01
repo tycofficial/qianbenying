@@ -773,6 +773,19 @@ paper.addEventListener('pointerup',e=>{
  const dx=e.clientX-first[1],dy=e.clientY-first[2];
  if(Math.abs(dx)>40&&Math.abs(dx)>1.6*Math.abs(dy))flip(dx>0?-1:1)
 });
+// Separate, complete encode with the same audio. Bind it to the
+// approved master so a subsequent cut cannot inherit a stale file.
+function addSmallerPrint(about,v){
+ const print={"master":"sha256:05610376f6b83340fd0b86ddc086dc1299e720ed66b42cfcc04b29dba555a427","id":"hibiki-7574-18f6b2136c896df4","frames":7574,"url":"https://github.com/tycofficial/qianbenying/releases/download/screening/Senbonzakura-Hanadayori-7574f-c1256278f9-1080p30-Compact.mp4","filename":"Senbonzakura-Hanadayori-7574f-c1256278f9-1080p30-Compact.mp4","bytes":471662961,"sha256":"sha256:c1256278f92aeb45c93fbb25c33820343f6186750a238b42488dc16d69f4d7a1"};
+ if(v.instant||!v.master||v.sha256!==print.master||v.frames!==print.frames||v.id!==print.id)return;
+ const bar=about.querySelector('.legend'),save=el('a','miniSave');
+ const size=mb(print.bytes),title='完整轻量版 · 1080p · 与高清版音轨相同 · '+size;
+ saveLink(save,{...print,src:print.url,instant:false});
+ save.title=title;
+ save.setAttribute('aria-label','下载'+v.label+'的轻量版，1080p，'+size);
+ save.append(glyph('save'),document.createTextNode('轻量下载'),el('span','miniBytes',size));
+ bar.classList.add('hasSmallPrint');bar.append(save)
+}
 function render(data,id){
  const prev=edition;edition=data;waiting=null;$('#notice').hidden=true;
  const f=$('#cuts');f.replaceChildren();
@@ -780,6 +793,7 @@ function render(data,id){
   let row=el('article','cut'),preview=button('thumb','',()=>play(v)),art=el('img');
   preview.setAttribute('aria-label','播放'+v.label);art.alt='';art.src=url(v.poster);preview.append(art,glyph('play'));
   let about=el('div','cutText');about.append(el('h3','',v.label),el('p','',v.description),el('div','legend',dur(v.seconds)+'　·　'+mb(v.bytes)+(v.silent?'　·　无声':'')));
+  addSmallerPrint(about,v);
   let actions=el('div','cutActions'),pick=button('select','切换版本',()=>chosen(v,true));
   const d=el('a','link','下载');d.prepend(glyph('save'));saveLink(d,v);d.setAttribute('aria-label','下载'+v.label);
   actions.append(pick,d);row.append(preview,about,actions);f.append(row)
