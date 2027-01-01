@@ -2,25 +2,25 @@
   "title": "千本桜 · 花信",
   "duration": 243.0,
   "total": 252.46754,
-  "frameCount": 4828,
+  "frameCount": 5068,
   "versions": [
     {
-      "id": "hibiki-4828-18f681b7905ef744",
-      "frames": 4828,
-      "seconds": 160.93333,
+      "id": "hibiki-5068-18f683ae9978b7b8",
+      "frames": 5068,
+      "seconds": 168.93333,
       "poster": "hana-express.jpg",
       "silent": false,
       "master": false,
       "label": "花信 · 最新进度",
-      "filename": "千本桜-花信-4828帧.mp4",
-      "bytes": 136457840,
+      "filename": "千本桜-花信-5068帧.mp4",
+      "bytes": 142807694,
       "instant": true,
-      "description": "新版已放映至 02:40.93。按桌面剪辑更新，含原曲。完整前作可在下方选择。",
+      "description": "新版已放映至 02:48.93。按桌面剪辑更新，含原曲。完整前作可在下方选择。",
       "stream": {
-        "src": "stream/5c3f466a458457471a020083c342cd64e5f00008.m3u8",
+        "src": "stream/d1dc2d1cea48053853272c751060ddb168bc6d09.m3u8",
         "codec": "640029",
-        "bytes": 136456473,
-        "parts": 40,
+        "bytes": 142806327,
+        "parts": 42,
         "shelf": "hanadayori",
         "pages": [
           "0dd3045f0f35c3ad8e98f3991b24fa8f6766ad9d.m4s",
@@ -40,6 +40,7 @@
           "4cfa64193dc052df9d4e2b172251c5b0ed5571b2.m4s",
           "556d4a18ee95d36de8b57f132c66a3a37a586024.m4s",
           "612859595f759099cf1aa4fe5d2b0b41916628b7.m4s",
+          "625977c4ab2db9620815f505ca0ed0531bb378e6.m4s",
           "6c0041caf5e8b9f56839c8215c8ec99e14ae8c71.m4s",
           "6dd38b5996e697b1ca2ccf29c874ed77199ffab3.mp4",
           "7ee58a669514b996f86c11ba92383e6aac501817.m4s",
@@ -60,6 +61,7 @@
           "e47ed6291bdbb8d741b030d3d89a1a98f32e9294.m4s",
           "e6b66505a3ece4bc0cb0e82a45025df62382f824.m4s",
           "ea8ebb70e00f8c7f1f153c1c858383ed928a39f5.m4s",
+          "f147af4dd724849c6b0b4779953e2d6538dd06fd.m4s",
           "f64dbf1291d5f01706178036082779204cbd548d.m4s",
           "f76ed83d8dbcb215d40ad98911d91f2648ee5bc3.m4s",
           "fb4d8fe748d1fda636b916b696f36f41e566309d.m4s",
@@ -130,32 +132,112 @@
   "stills": [
     {
       "src": "hana-express.jpg",
-      "alt": "朱桥 · 初电"
+      "alt": "朱桥 · 初电",
+      "frame": 188,
+      "thumb": "hana-express-tile.jpg"
     },
     {
       "src": "hana-tokei.jpg",
-      "alt": "序 · 站钟与压印"
+      "alt": "序 · 站钟与压印",
+      "frame": 43,
+      "thumb": "hana-tokei-tile.jpg"
     },
     {
       "src": "hana-crane.jpg",
-      "alt": "屋脊 · 金鹤"
+      "alt": "屋脊 · 金鹤",
+      "frame": 358,
+      "thumb": "hana-crane-tile.jpg"
     },
     {
       "src": "hana-title.jpg",
-      "alt": "题名 · 千本桜"
+      "alt": "题名 · 千本桜",
+      "frame": 430,
+      "thumb": "hana-title-tile.jpg"
     },
     {
       "src": "hana-brass.jpg",
-      "alt": "踏切 · 铜铃"
+      "alt": "踏切 · 铜铃",
+      "frame": 600,
+      "thumb": "hana-brass-tile.jpg"
     },
     {
       "src": "hana-seal.jpg",
-      "alt": "初音 · 来信"
+      "alt": "初音 · 来信",
+      "frame": 738,
+      "thumb": "hana-seal-tile.jpg"
     },
     {
       "src": "hana-aisle.jpg",
-      "alt": "客车 · 春风"
+      "alt": "客车 · 春风",
+      "frame": 849,
+      "thumb": "hana-aisle-tile.jpg"
+    },
+    {
+      "src": "hana-theater.jpg",
+      "alt": "小戏台 · 对扇",
+      "frame": 1593,
+      "thumb": "hana-theater-tile.jpg"
+    },
+    {
+      "src": "hana-voice.jpg",
+      "alt": "风声 · 来电",
+      "frame": 1842,
+      "thumb": "hana-voice-tile.jpg"
+    },
+    {
+      "src": "hana-record.jpg",
+      "alt": "留声机 · 铜花",
+      "frame": 2248,
+      "thumb": "hana-record-tile.jpg"
+    },
+    {
+      "src": "hana-parade.jpg",
+      "alt": "金屏 · 花魁道中",
+      "frame": 2989,
+      "thumb": "hana-parade-tile.jpg"
+    },
+    {
+      "src": "hana-lotus.jpg",
+      "alt": "莲灯 · 水月",
+      "frame": 3343,
+      "thumb": "hana-lotus-tile.jpg"
+    },
+    {
+      "src": "hana-rush.jpg",
+      "alt": "并轨 · 一瞥",
+      "frame": 4671,
+      "thumb": "hana-rush-tile.jpg"
+    },
+    {
+      "src": "hana-maple.jpg",
+      "alt": "红枫 · 铁桥",
+      "frame": 4722,
+      "thumb": "hana-maple-tile.jpg"
+    },
+    {
+      "src": "hana-orbit.jpg",
+      "alt": "花钟 · 初雪",
+      "frame": 4808,
+      "thumb": "hana-orbit-tile.jpg"
+    },
+    {
+      "src": "hana-snow.jpg",
+      "alt": "雪廊 · 琉璃",
+      "frame": 4885,
+      "thumb": "hana-snow-tile.jpg"
+    },
+    {
+      "src": "hana-keys.jpg",
+      "alt": "月桥 · 琴河",
+      "frame": 4987,
+      "thumb": "hana-keys-tile.jpg"
+    },
+    {
+      "src": "hana-ferry.jpg",
+      "alt": "舟灯 · 晨光",
+      "frame": 5023,
+      "thumb": "hana-ferry-tile.jpg"
     }
   ],
-  "updated": "2027-01-01T09:58:14+08:00"
+  "updated": "2027-01-01T10:44:04+08:00"
 }
