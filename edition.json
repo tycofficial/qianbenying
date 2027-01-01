@@ -1,26 +1,26 @@
 {
   "title": "千本桜 · 花信",
-  "duration": 243.0,
+  "duration": 252.46667,
   "total": 252.46754,
-  "frameCount": 7290,
+  "frameCount": 7574,
   "versions": [
     {
-      "id": "hibiki-7290-18f6a048f29e8b90",
-      "frames": 7290,
-      "seconds": 243.0,
+      "id": "hibiki-7574-18f6a42a175e30e0",
+      "frames": 7574,
+      "seconds": 252.46667,
       "poster": "hana-express.jpg",
       "silent": false,
       "master": false,
       "label": "花信 · 最新进度",
-      "filename": "千本桜-花信-7290帧.mp4",
-      "bytes": 205241594,
+      "filename": "千本桜-花信-7574帧.mp4",
+      "bytes": 212458789,
       "instant": true,
-      "description": "新版已放映至 04:03.00。按桌面剪辑更新，含原曲。完整前作可在下方选择。",
+      "description": "海湾从落日入夜，延续至原曲结束。前奏重制中。",
       "stream": {
-        "src": "stream/ca9d63e51d551d44c34bd9c83b579045a6519e74.m3u8",
+        "src": "stream/15ab05aa95d6ecc3c88178d2f7b2eda38ec12941.m3u8",
         "codec": "640029",
-        "bytes": 205240227,
-        "parts": 60,
+        "bytes": 212457422,
+        "parts": 63,
         "shelf": "hanadayori",
         "pages": [
           "0dd3045f0f35c3ad8e98f3991b24fa8f6766ad9d.m4s",
@@ -370,7 +370,19 @@
       "alt": "尾声 · 伞下",
       "frame": 7247,
       "thumb": "hana-homeward-tile.jpg"
+    },
+    {
+      "src": "hana-afterglow.jpg",
+      "alt": "日落 · 远岫",
+      "frame": 7336,
+      "thumb": "hana-afterglow-tile.jpg"
+    },
+    {
+      "src": "hana-stars.jpg",
+      "alt": "夜樱 · 星汐",
+      "frame": 7545,
+      "thumb": "hana-stars-tile.jpg"
     }
   ],
-  "updated": "2027-01-01T19:42:15+08:00"
+  "updated": "2027-01-01T20:16:00+08:00"
 }
