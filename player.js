@@ -279,25 +279,106 @@ function saveBlob(blob,file,box,remove){
  link.href=href;link.download=file;link.hidden=true;box.append(link);link.click();link.remove();
  setTimeout(()=>{URL.revokeObjectURL(href);remove?.().catch(()=>{})},120000)
 }
+// A short-lived, per-click download response. The player, pictures,
+// playlists and online updates all remain outside the worker's scope.
+async function openFilmSink(v,job){
+ if(!navigator.serviceWorker||!globalThis.TransformStream||!globalThis.MessageChannel||!isSecureContext)return null;
+ const base=new URL('./',location.href);
+ const id=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('');
+ const scope=new URL('receive/'+id+'/',base).href;
+ const file=new URL('receive-mp4.js',base);
+ let reg,box,port,writer,ended=false,active=false,finished=0;
+ const signal=job.signal;
+ const abort=()=>{if(writer&&!ended)writer.abort().catch(()=>{});release()};
+ const release=()=>{
+  if(ended)return;
+  ended=true;signal.removeEventListener('abort',abort);window.removeEventListener('pagehide',abort);
+  port?.close();box?.remove();
+  if(reg&&reg.scope===scope)reg.unregister().catch(()=>{})
+ };
+ function within(task,ms){
+  return new Promise((resolve,reject)=>{
+   const fail=()=>stop(reject,new Error('浏览器下载未就绪'));
+   const timer=setTimeout(fail,ms);
+   function stop(fn,val){clearTimeout(timer);signal.removeEventListener('abort',fail);fn(val)}
+   signal.addEventListener('abort',fail,{once:true});
+   task.then(x=>stop(resolve,x),e=>stop(reject,e));
+   if(signal.aborted)fail()
+  })
+ }
+ try{
+  const registered=navigator.serviceWorker.register(file.href,{scope,updateViaCache:'none'});
+  registered.then(r=>{if(ended&&r.scope===scope)r.unregister().catch(()=>{})}).catch(()=>{});
+  reg=await within(registered,9000);
+  if(reg.scope!==scope)throw Error('下载目录不符');
+  const worker=reg.active||reg.waiting||reg.installing;
+  if(!worker||worker.scriptURL!==file.href)throw Error('下载组件不可用');
+  if(worker.state!=='activated'){
+   await within(new Promise((resolve,reject)=>{
+    function state(){
+     if(worker.state==='activated'||worker.state==='redundant'){
+      worker.removeEventListener('statechange',state);
+      if(worker.state==='activated')resolve();else reject(Error('不能启动下载'))
+     }
+    }
+    worker.addEventListener('statechange',state);state()
+   }),6000)
+  }
+  const link=new MessageChannel(),stream=new TransformStream();
+  writer=stream.writable.getWriter();port=link.port1;
+  writer.closed.catch(()=>{if(active&&!ended)job.abort()});
+  const start=new Promise((resolve,reject)=>{
+   port.onmessage=e=>{
+    if(e.data==='prepared'&&!box){
+     box=document.createElement('iframe');
+     box.hidden=true;box.title='保存影片';
+     box.src=scope+'film.mp4';document.body.append(box)
+    }else if(e.data==='opened'&&box)resolve();
+    else reject(Error('下载通道不可用'))
+   };
+   port.onmessageerror=()=>reject(Error('下载通道不可用'))
+  });
+  worker.postMessage({op:'screening-file-1',nonce:id,name:v.filename,bytes:v.bytes,body:stream.readable},[link.port2,stream.readable]);
+  await within(start,6500);
+  if(signal.aborted)throw Error('取消');
+  active=true;
+  signal.addEventListener('abort',abort,{once:true});window.addEventListener('pagehide',abort,{once:true});
+  return {
+   async write(packet){
+    const n=packet.byteLength;
+    if(ended||n<=0||finished+n>v.bytes)throw Error('传片长度不符');
+    await within(writer.write(new Uint8Array(packet)),60000);finished+=n
+   },
+   async close(){
+    if(ended||finished!==v.bytes)throw Error('传片未完成');
+    active=false;
+    await within(writer.close(),60000);
+    setTimeout(release,2000)
+   },
+   abort
+  }
+ }catch{abort();return null}
+}
 async function downloadOriginal(v){
  if(saving){$('#collect').scrollIntoView({block:'nearest'});return}
  const controls=$('#collect'),bar=controls.querySelector('progress'),cancel=$('#cancelSave');
  const job=new AbortController();saving=job;
  const digest=v.sha256?.slice(7);
- let path,dir,writable,received=0,done=false;
+ let path,dir,writable,sink,received=0,done=false;
  controls.hidden=false;bar.value=0;cancel.hidden=false;cancel.onclick=()=>job.abort();
  say('#saving','正在选择下载线路');
  const close=async()=>{if(dir&&path)await dir.removeEntry(path).catch(()=>{})};
- const free=async()=>{try{await writable?.abort()}catch{}await close()};
+ const free=async()=>{sink?.abort();try{await writable?.abort()}catch{}await close()};
  const handOver=()=>{
   const link=el('a');link.href=url(v.src);link.download=v.filename;link.hidden=true;
   controls.append(link);link.click();link.remove();toast('已改用网页下载原文件')
  };
  try{
-  let c=await lane.ready(1500);
-  if(!digest||!c?.ranges?.has(digest))throw Error('未连接');
+  let c=await lane.ready(lane.available?4100:0);
+  if(!digest||!c?.ranges?.has(digest)||!Number.isSafeInteger(v.bytes)||v.bytes<1||v.bytes>=2**31)throw Error('未连接');
   const parts=[],unit=c.unit;
-  if(v.bytes>100000000&&navigator.storage?.getDirectory){
+  if(v.bytes>100000000)sink=await openFilmSink(v,job);
+  if(!sink&&v.bytes>100000000&&navigator.storage?.getDirectory){
    try{
     const quota=await navigator.storage.estimate();
     if(quota.quota-quota.usage>v.bytes*1.14){
@@ -309,23 +390,72 @@ async function downloadOriginal(v){
    }catch{await free();dir=path=writable=null}
   }
   const start=performance.now();
-  for(let i=0;received<v.bytes;i++){
-   if(job.signal.aborted)throw Error('取消');
-   let b;
-   try{b=await lane.transfer(c,digest,i,job.signal,unit)}
-   catch{
-    if(job.signal.aborted)throw Error('取消');
-    lane.start(true);c=await lane.ready(6300);
-    if(!c||!c.ranges.has(digest))throw Error('已断开');
-    b=await lane.transfer(c,digest,i,job.signal,unit)
-   }
-   if(b.byteLength!==Math.min(v.bytes-received,unit))throw Error('分块大小');
-   if(writable)await writable.write(b);else parts.push(new Blob([b]));
-   received+=b.byteLength;bar.value=100*received/v.bytes;
-   const rate=received/Math.max(1,(performance.now()-start)/1000);
-   say('#saving','电脑直传 · '+mb(received)+' / '+mb(v.bytes)+'　'+mb(rate)+'/s')
+  const count=Math.ceil(v.bytes/unit);
+  const inFlight=new Map();
+  let width=1,controller=new AbortController(),streak=0;
+  job.signal.addEventListener('abort',()=>controller.abort(),{once:true});
+  // Keep a single written prefix. A retry discards only uncommitted
+  // requests. A new session must advertise exactly this signed release.
+  const stop=()=>{
+   if(job.signal.aborted)throw Error('已取消')
+  };
+  const backoff=ms=>new Promise(resolve=>{
+   const end=()=>{clearTimeout(timer);job.signal.removeEventListener('abort',end);resolve()};
+   const timer=setTimeout(end,ms);job.signal.addEventListener('abort',end,{once:true})
+  });
+  function queue(index){
+   if(index>=count||inFlight.has(index))return;
+   const sent=performance.now();
+   const packet=lane.transfer(c,digest,index,controller.signal,unit)
+    .then(body=>({body,elapsed:performance.now()-sent}),()=>({body:null}));
+   inFlight.set(index,packet)
   }
+  async function resume(){
+   controller.abort();inFlight.clear();width=1;streak=0;
+   controller=new AbortController();
+   for(const ms of [160,650,1300,2100,3300]){
+    stop();
+    if(!lane.available)break;
+    say('#saving','保留进度 · '+mb(received)+' / '+mb(v.bytes)+'　正在重连');
+    await backoff(ms);stop();
+    lane.start(true);
+    const bridge=await lane.ready(9400);
+    stop();
+    if(bridge?.ranges?.has(digest)&&bridge.unit===unit&&!bridge.closed){
+     c=bridge;
+     return
+    }
+   }
+   throw Error('暂时无法直传')
+  }
+  try{
+   for(let i=0;i<count;i++){
+    let body,elapsed;
+    for(let tries=0;;tries++){
+     stop();
+     queue(i);
+     if(width===2)queue(i+1);
+     ({body,elapsed}=await inFlight.get(i));inFlight.delete(i);
+     stop();
+     if(body)break;
+     if(tries>=3)throw Error('重试后仍然中断');
+     await resume()
+    }
+    if(i*unit!==received||body.byteLength!==Math.min(v.bytes-received,unit))throw Error('分块大小');
+    if(elapsed<3000){if(++streak>=2)width=2}else{streak=0;width=1}
+    const length=body.byteLength;
+    if(sink)await sink.write(body);
+    else if(writable)await writable.write(body);
+    else parts.push(new Blob([body]));
+    received+=length;bar.value=100*received/v.bytes;
+    const rate=received/Math.max(1,(performance.now()-start)/1000);
+    say('#saving','电脑直传 · '+mb(received)+' / '+mb(v.bytes)+'　'+mb(rate)+'/s')
+   }
+  }finally{controller.abort();inFlight.clear()}
   if(job.signal.aborted||received!==v.bytes)throw Error('已停止');
+  if(sink){
+   await sink.close();done=true;toast('已发送完整影片，请在浏览器下载列表查看');return
+  }
   let file;
   if(writable){
    await writable.close();
@@ -338,6 +468,7 @@ async function downloadOriginal(v){
   if(!job.signal.aborted)handOver()
  }finally{controls.hidden=true;saving=null}
 }
+
 
 async function requestWeb(src,opts,allowRepo,stream){
  const path=approvedPart(src),project=stream?.shelf===shelf;
