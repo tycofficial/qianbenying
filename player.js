@@ -8,7 +8,11 @@ const mb=n=>n>=1e9?(n/1e9).toFixed(2)+' GB':(n/1e6).toFixed(1)+' MB';
 function url(s){
  if(typeof s==='string'&&/^https:\/\/github\.com\/tycofficial\/qianbenying\/releases\/download\/[a-z0-9._-]+\/[A-Za-z0-9_.-]+\.mp4$/.test(s))return s;
  if(typeof s!=='string'||!/^\/?[A-Za-z0-9_-][a-zA-Z0-9_.\/-]*$/.test(s)||s.includes('..'))throw Error('地址不可用');
- const u=new URL(s,document.baseURI);if(u.origin!==location.origin)throw Error('无效地址');return u.href
+ const u=new URL(s,document.baseURI);if(u.origin!==location.origin)throw Error('无效地址');
+  // Artwork is referenced by both the embedded catalogue and the live
+  // cut. A new print must never inherit a stale browser image.
+  if(/^hana-[a-z0-9-]+[.]jpg$/.test(s)&&edition?.updated)u.searchParams.set('v',String(Date.parse(edition.updated)));
+  return u.href
 }
 function glyph(k){
  const ns='http://www.w3.org/2000/svg',s=document.createElementNS(ns,'svg'),u=document.createElementNS(ns,'use');
@@ -45,7 +49,7 @@ function checkShelf(d){
  const v=d.versions[0];
  if(!v.stream?.shelf)return d;
  if(v.stream.shelf!==shelf||!/^hibiki-[0-9]{4}-[0-9a-f]{8,18}$/.test(v.id)||v.frames!==d.frameCount||
-    v.frames<1||v.frames>7290||Math.abs(v.seconds-v.frames/30)>.001||v.silent||
+    v.frames<1||v.frames>7574||Math.abs(v.seconds-v.frames/30)>.001||v.silent||
     (v.instant&&(v.bytes<v.stream.bytes||v.bytes>v.stream.bytes+300000))||
     d.versions.length!==4||d.versions.slice(1).some(k=>k.stream?.shelf))throw Error('放映日期或版本不正确');
  return d
